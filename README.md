@@ -24,6 +24,7 @@ Describe an app, get code with a UI, data and logic you can keep iterating on by
 - [Replit Agent](https://replit.com) — AI agent inside Replit's cloud IDE that builds, runs and deploys apps.
 - [Base44](https://base44.com) — All-in-one builder with built-in database, auth and hosting.
 - [Veloxa Build](https://veloxahost.com/veloxa-build?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-app-builders) — AI website and app builder with hosting included on every plan, per-message cost shown in dollars, no seat fees, and code download as plain HTML/CSS/JS.
+- [Greta.sh](https://www.greta.sh) — Chat-based builder that generates a full-stack web app (frontend, backend and database) and deploys it to a live URL.
 
 ## Website builders with AI
 
