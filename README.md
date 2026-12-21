@@ -37,6 +37,7 @@ Traditional site builders that added AI generation — best for marketing sites 
 - [10Web](https://10web.io) — AI builder that generates WordPress sites.
 - [Mixo](https://www.mixo.io) — Quick AI landing pages for validating ideas.
 - [Carrd](https://carrd.co) — Simple one-page sites (not AI-first, but a common alternative for tiny sites).
+- [TryInstantSite](https://tryinstantsite.com/) — Guided small-business website builder that creates a reviewable draft and supports practical SEO, accessibility, analytics and AI-agent readiness checks.
 
 ## Open-source and self-hostable
 
