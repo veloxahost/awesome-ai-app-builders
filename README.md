@@ -19,6 +19,7 @@ A curated list of tools that turn a text prompt into a working website or web ap
 Describe an app, get code with a UI, data and logic you can keep iterating on by chat.
 
 - [Lovable](https://lovable.dev) — Chat-to-app builder producing React/Vite projects, with GitHub sync and Supabase integration.
+- [OmniBuild Better](https://omnibuildbetter.com/) — Builds editable React apps from prompts with a live preview and downloadable source.
 - [Bolt.new](https://bolt.new) — StackBlitz's in-browser builder that runs full-stack JavaScript apps in WebContainers.
 - [v0](https://v0.app) — Vercel's generative UI and app builder, focused on React/Next.js and one-click Vercel deploys.
 - [Replit Agent](https://replit.com) — AI agent inside Replit's cloud IDE that builds, runs and deploys apps.
